@@ -2,4 +2,14 @@
 ## 2. 1 nearest neighbor search
 ## 3. Document representation in nearest neighbor searching 
 
- 
+     Solution: 
+      Document in nearest neighbor search is represented by the bag of words with each words have their 
+      respective frequency.
+     
+     Problem :
+      Most common words like ( the, a, is, have etc.) will occurs very frequently in the documents and have 
+      more weights for deciding the relevance of the document 
+
+        Solution : 
+         To overcome the problem above he have the TF-IDF concept which assigns the weights to the different
+         words as per their frequency in the Document.
