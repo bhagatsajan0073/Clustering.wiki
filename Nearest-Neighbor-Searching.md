@@ -29,3 +29,5 @@
        Trade off: local frequency vs. global rarity
 
        TF-IDF = tf * idf 
+
+## 5. Distance Matrices 
