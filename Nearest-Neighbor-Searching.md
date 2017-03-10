@@ -36,3 +36,7 @@
 
        In 1D, just Euclidean distance:
          distance(xi,xq) = |xi-xq| 
+       
+       In Multiple Directions : 
+         Scaled Euclidean distance
+           distance(xi, xq) =a1(xi[1]-xq[1])2 + … + ad(xi[d]-xq[d])2
