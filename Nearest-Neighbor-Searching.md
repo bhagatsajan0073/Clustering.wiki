@@ -26,3 +26,6 @@
 
                  Inverse Document Frequency = Log(# of docs/(1 + # of docs having the words))
 
+       Trade off: local frequency vs. global rarity
+
+       TF-IDF = tf * idf 
