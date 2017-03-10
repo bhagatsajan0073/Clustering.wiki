@@ -39,4 +39,4 @@
        
        In Multiple Directions : 
          Scaled Euclidean distance
-           distance(xi, xq) =\sqrt{(xi[1]-xq[1])2 + … +(xi[d]-xq[d])2}\
+           distance(xi, xq) ={\sqrt(xi[1]-xq[1])2 + … +(xi[d]-xq[d])2}
