@@ -32,4 +32,7 @@
 
 ## 5. Distance Matrices 
 
-      __Defining Notion of closest
+      Defining Notion of closest
+
+       In 1D, just Euclidean distance:
+         distance(xi,xq) = |xi-xq| 
