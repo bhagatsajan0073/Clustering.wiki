@@ -13,3 +13,10 @@
         Solution : 
          To overcome the problem above he have the TF-IDF(Term Frequency Inverse Document Frequency) concept 
          which assigns the weights to the different words as per their frequency in the Document.
+
+## 4. TF-IDF Representation
+      
+       Emphasize on important words 
+       
+       1. Appears frequently in document (common locally) 
+       2. Appears rarely in the corpus (rare globally)
