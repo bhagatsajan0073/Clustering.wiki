@@ -19,4 +19,10 @@
        Emphasize on important words 
        
        1. Appears frequently in document (common locally) 
+              
+                 Term Frequency = Frequency of Words in Document / Word Count 
+
        2. Appears rarely in the corpus (rare globally)
+
+                 Inverse Document Frequency = Log(# of docs/(1+ # of docs having the words))
+
