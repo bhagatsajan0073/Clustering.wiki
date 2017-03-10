@@ -11,5 +11,5 @@
       more weights for deciding the relevance of the document 
 
         Solution : 
-         To overcome the problem above he have the TF-IDF**(Term Frequency Inverse Document Frequency)** concept which assigns the weights to the different
+         To overcome the problem above he have the TF-IDF(**Term Frequency Inverse Document Frequency**) concept which assigns the weights to the different
          words as per their frequency in the Document.
