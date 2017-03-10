@@ -24,5 +24,5 @@
 
        2. Appears rarely in the corpus (rare globally)
 
-                 Inverse Document Frequency = Log(# of docs/(1+ # of docs having the words))
+                 Inverse Document Frequency = Log(# of docs/(1 + # of docs having the words))
 
