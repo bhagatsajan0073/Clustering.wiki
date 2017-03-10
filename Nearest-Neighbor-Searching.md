@@ -31,3 +31,5 @@
        TF-IDF = tf * idf 
 
 ## 5. Distance Matrices 
+
+      __Defining Notion of closest
