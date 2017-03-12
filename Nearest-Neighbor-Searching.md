@@ -49,4 +49,12 @@
         dot product of vector A and Vector B = Magnitude(A) X Magnitude(B) Cos(Q)
         Q = Angle between Vector A and Vector B
 
-        Cos(Q) = A.B/|A||B|
+        similarity=Cos(Q) = A.B/|A||B|
+
+        Depending on Value of Cos(Q) 
+        1. Cos(Q) is ~ 1  i.e. Q=0 both the documents are similar to each other 
+        2. Cos(Q) is ~ 0  i.e  Q=90 degree. documents are not similar to each other
+
+       Distance = 1 - similarity
+
+       Lower the value of distance between two documents higher will the similarity between them.
