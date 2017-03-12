@@ -40,3 +40,5 @@
        In Multiple Directions : 
          Scaled Euclidean distance
             distance(xi, xq) =sqrt( a1(xi[1]-xq[1])^2 + … + ad(xi[d]-xq[d])^2)
+
+        a1,a2,a3 ... a nth are the weights associated with the different features.
