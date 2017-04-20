@@ -13,3 +13,5 @@
 * Half Kernels.
 * Crescent and Full Moon.
 * Outlier.
+
+# Clustering via K-Means 
