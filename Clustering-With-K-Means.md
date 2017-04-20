@@ -18,8 +18,8 @@
 *  Assumption - Score is defined as the distance from the cluster center(Smaller the Distance between the cluster center and the document higher is the preference for assigning that document to that cluster).
 
 ## K-Means Algorithm
-1. Initialize cluster centers.
+1. Initialize cluster centers**u<sub>j</sub>**.
 2. Assign observations to closest cluster center.<br>
-   Z<sub>i</sub> <- arg min <down>j</down> ||U<sub>j</sub> - X<sub>i</sub>||<sup>2</sup><sub>2</sub>
+   z<sub>i</sub> <- arg min <down>j</down> ||u<sub>j</sub> - x<sub>i</sub>||<sup>2</sup><sub>2</sub>
 3. Revise cluster centers as mean of assigned observations.
 4. Repeat 1.+2. until convergence.
