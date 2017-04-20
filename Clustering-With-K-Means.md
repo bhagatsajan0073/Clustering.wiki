@@ -16,3 +16,5 @@
 
 # Clustering via K-Means 
 *  Assumption - Score is defined as the distance from the cluster center(Smaller the Distance between the cluster center and the document higher is the preference for assigning that document to that cluster).
+
+## K-Means Algorithm
