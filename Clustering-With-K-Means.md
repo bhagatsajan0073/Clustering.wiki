@@ -26,3 +26,10 @@
    u<sub>j</sub> <- 1/n<sub>j</sub> &Sigma;x<sub>i</sub><br>
    n<sub>j</sub> is number of observations in cluster j and summation is over distance between points in j<sup>th</sup> clusters.
 4. Repeat 1 + 2 until convergence.
+   
+## K-Means as coordinate descent
+1. Assign observations to closest cluster center<br>
+   z<sub>i</sub> <- arg min<sub>j</sub> ||u<sub>j</sub> - x<sub>i</sub>||<sup>2</sup><sub>2</sub><br>
+   z<sub>i</sub> inferred labels and y<sub>i</sub> supervised learning labels.
+2. Revise cluster centers as mean of assigned observations<br>
+   u<sub>j</sub> <- arg min<sub>u</sub> &Sigma; ||u - x<sub>i</sub>||<sup>2</sup><sub>2</sub>
