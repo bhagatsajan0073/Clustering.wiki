@@ -18,3 +18,7 @@
 *  Assumption - Score is defined as the distance from the cluster center(Smaller the Distance between the cluster center and the document higher is the preference for assigning that document to that cluster).
 
 ## K-Means Algorithm
+1. Initialize cluster centers.
+2. Assign observations to closest cluster center.
+3. Revise cluster centers as mean of assigned observations.
+4. Repeat 1.+2. until convergence.
