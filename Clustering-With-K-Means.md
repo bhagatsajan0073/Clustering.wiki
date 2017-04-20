@@ -15,3 +15,4 @@
 * Outlier.
 
 # Clustering via K-Means 
+  Assumption - Score is defined as the distance from the cluster center.
