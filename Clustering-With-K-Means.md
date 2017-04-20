@@ -1,5 +1,6 @@
 # Introduction to Clustering 
-* An unsupervised learning task
+* A Cluster is Defined by the **Center** and **Shape/Spread**.
+* An **unsupervised learning** task
 * Cluster the objects/topics by calculating distance from the center.
 * Different from **Supervised Learning** multi-class classification as true label are not known in this while clustering the objects to different clusters.
 * Input Document as a Vector X<sub>i</sub>.
