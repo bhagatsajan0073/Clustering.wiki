@@ -22,6 +22,6 @@
 2. Assign observations(x<sub>i</sub>) to closest cluster center.<br>
    z<sub>i</sub> <- arg min <down>j</down> ||u<sub>j</sub> - x<sub>i</sub>||<sup>2</sup><sub>2</sub><br>
    z<sub>i</sub> inferred labels and y<sub>i</sub> supervised learning labels.
-3. Revise cluster centers as mean of assigned observations.
-   u<sub>j</sub> <- 1/n<sub>j</sub> SIGMA x<sub>i</sub>
+3. Revise cluster centers as mean of assigned observations.<br>
+   u<sub>j</sub> <- 1/n<sub>j</sub> x<sub>i</sub>
 4. Repeat 1 + 2 until convergence.
