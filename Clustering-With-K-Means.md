@@ -20,6 +20,6 @@
 ## K-Means Algorithm
 1. Initialize cluster centers.
 2. Assign observations to closest cluster center.<br>
-   Z<sub>i</sub> <- arg min <bottom>j</bottom> ||U<sub>j</sub> - X<sub>i</sub>||<sup>2</sup><sub>2</sub>
+   Z<sub>i</sub> <- arg min <down>j</down> ||U<sub>j</sub> - X<sub>i</sub>||<sup>2</sup><sub>2</sub>
 3. Revise cluster centers as mean of assigned observations.
 4. Repeat 1.+2. until convergence.
