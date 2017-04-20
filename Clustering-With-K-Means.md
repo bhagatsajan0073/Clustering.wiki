@@ -23,5 +23,7 @@
    z<sub>i</sub> <- arg min <down>j</down> ||u<sub>j</sub> - x<sub>i</sub>||<sup>2</sup><sub>2</sub><br>
    z<sub>i</sub> inferred labels and y<sub>i</sub> supervised learning labels.
 3. Revise cluster centers as mean of assigned observations.<br>
-   u<sub>j</sub> <- 1/n<sub>j</sub> \sum_{i=1}^{10} t_i
+   u<sub>j</sub> <- 1/n<sub>j</sub> \[
+    e^{2\pi \sqrt{-1}} = 1,
+ \]
 4. Repeat 1 + 2 until convergence.
