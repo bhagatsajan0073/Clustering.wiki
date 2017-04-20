@@ -25,3 +25,5 @@
 3. Revise cluster centers as mean of assigned observations.<br>
    u<sub>j</sub> <- 1/n<sub>j</sub> \sum
 4. Repeat 1 + 2 until convergence.
+
+\usepackage{mathtools}
