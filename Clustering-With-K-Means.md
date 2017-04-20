@@ -5,3 +5,11 @@
 * Different from **Supervised Learning** multi-class classification as true label are not known in this while clustering the objects to different clusters.
 * Input Document as a Vector X<sub>i</sub>.
 * Output will be Cluster Label Z<sub>i</sub>
+
+# Other Challenging Cluster to Discover
+* Cluster inside the cluster.
+* Two Spirals.
+* Corners.
+* Half Kernels.
+* Crescent and Full Moon.
+* Outlier.
